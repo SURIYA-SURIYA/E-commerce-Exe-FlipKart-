@@ -1,0 +1,119 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Fridge",
+      "price": 29000,
+      "image": "Images/Home/fridge.jpg",
+      "tag":"BestSeller",
+      "rating":"6.5",
+      "description":"Samsung Industry and Company",
+      "waranty":"4 Months Only",
+      "offer":"60%"
+    },
+    {
+      "id": 2,
+      "name": "Washing Machine",
+      "price": 80000,
+      "image": "Images/Home/wasing machine.jpg",
+      "tag":"BestSeller",
+      "rating":"3.5",
+      "description":"Lg Industry and Companys",
+      "waranty":"8 Months Only",
+      "offer":"30%"
+    },
+    {
+      "id": 3,
+      "name": "Smart Tv",
+      "price": 50999,
+      "image": "Images/Home/tv.jpg",
+      "rating":"6.5",
+      "description":"Sony Max Industry and Company",
+      "waranty":"6 Months Only",
+      "offer":"30%"
+    },
+    {
+      "id": 4,
+      "name": "Iron Box",
+      "price": 5000,
+      "image": "Images/Home/iron box.jpg",
+      "tag":"BestSeller",
+      "rating":"8.5",
+      "description":"Pretti Industry and Company",
+      "waranty":"6 Months Only",
+      "offer":"70%"
+    },
+    {
+      "id": 5,
+      "name": "Air Conditionar",
+      "price": 20000,
+      "image": "Images/Home/Ac.jpg",
+      "rating":"2.5",
+      "description":"Noisey Industry and Company",
+      "waranty":"6 Months Only",
+      "offer":"30%"
+    },
+    {
+      "id": 6,
+      "name": "Room Heater",
+      "price": 39000,
+      "image": "Images/Home/heater.jpg",
+      "tag":"New",
+       "rating":"9.5",
+      "description":"Nano Industry and Company",
+      "waranty":"6 Months Only",
+      "offer":"70%"
+    },
+    {
+      "id": 7,
+      "name": "Gas stove",
+      "price": 9000,
+      "image": "Images/Home/gas stove.jpg",
+      "tag":"BestSeller",
+      "rating":"4.5",
+      "description":"Pretty Industry and Company",
+      "waranty":"6 Months Only",
+      "offer":"40%"
+    },
+    {
+      "id": 8,
+      "name": "butterfly Mixer",
+      "price": 12000,
+      "image": "Images/Home/mixer.jpg",
+      "rating":"7.5",
+      "description":"Butterfly Industry and Company",
+      "waranty":"6 Months Only",
+      "offer":"30%"
+    },
+    {
+      "id": 9,
+      "name": "Micro Oven",
+      "price": 8000,
+      "image": "Images/Home/micro oven.jpg",
+       "rating":"4.5",
+      "description":"Sony Industry and Company",
+      "waranty":"6 Months Only",
+      "offer":"40%"
+    },
+    {
+      "id": 10,
+      "name": "Vaccum Cleaner",
+      "price": 25000,
+      "image": "Images/Home/Ac.jpg",
+       "rating":"4.5",
+      "description":"Pretty Industry and Company",
+      "waranty":"6 Months Only",
+      "offer":"40%"
+    },
+    {
+      "id": 11,
+      "name": "Preethi Cooker",
+      "price": 15000,
+      "image": "Images/Home/cooker.jpg",
+       "rating":"2.5",
+      "description":"LG Industry and Company",
+      "waranty":"6 Months Only",
+      "offer":"60%"
+    }
+  ]
+}
